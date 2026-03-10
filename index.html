@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PongGame</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="layout">
+        <section class="game">
+            <section class="canvas">
+                <div class="hud">
+                    <span class="player1" id="Player1Name">Player1</span>
+                    <span class="score">
+                        <span id="p1Score">0</span> : <span id="p2Score">0</span>
+                    </span>
+                    <span class="player2" id="Player2Name">Player2</span>
+                </div>
+                <canvas id="GameCanvas" width="800" height="450"></canvas>
+            </section>
+        </section>
+
+        <section class="controls">
+            <h2>Controls</h2>
+            <div class="buttons">
+                <button class="start">Start</button>
+                <button class="stop">Stop</button>
+            </div>
+        </section>
+<!--Milestone #1 Complete: Created a canvas element, added the control panel beside canvas-->
+    </main>
+    <script src="js/app.js"></script>
+</body>
+</html>

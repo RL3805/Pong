@@ -1,0 +1,37 @@
+body{
+    margin: 50px;
+    font-family: "Press Start 2P";
+    background-color: #001418;
+    color: white;
+}
+.layout{
+    display: grid;
+    grid-template-columns: 800px 1fr;
+    gap: 30px;
+    padding: 20px;
+    align-items: start;
+}
+#GameCanvas{
+    border: 2px solid #ffffff;
+    background-color: #f7f7f7;
+    display: block;
+    
+}
+.hud{
+    border: 2px solid #ffffff;
+    border-bottom: none;
+    padding: 20px;
+    width: 760px; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #004f61;
+}
+.controls{
+    border: 2px solid #ffffff;
+    background-color: #004f61;
+    margin-left: 20px;
+    padding: 20px;
+    justify-items: center;
+}
+/*Milestone #1 Complete: Styled the HTML and configurated the layout*/
