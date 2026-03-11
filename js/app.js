@@ -26,8 +26,8 @@ const ball = {
     x: canvas.width/2,
     y: canvas.height/2,
     r: 8, 
-    vx: 7,
-    vy: 5
+    vx: 5,
+    vy: 3
 };
 
 
