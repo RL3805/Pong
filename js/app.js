@@ -26,8 +26,8 @@ const ball = {
     x: canvas.width/2,
     y: canvas.height/2,
     r: 8, 
-    vx: 4,
-    vy: 3
+    vx: 7,
+    vy: 5
 };
 
 
@@ -39,6 +39,16 @@ document.addEventListener("keydown", (event) => {
 document.addEventListener("keyup", (event) => {
     keys[event.key] = false;
 });
+
+
+function isColliding(ball, paddle) {
+    return (
+        ball.x - ball.r < paddle.x + paddle.w &&
+        ball.x + ball.r > paddle.x &&
+        ball.y - ball.r < paddle.y + paddle.h &&
+        ball.y + ball.r > paddle.y
+    );
+}
 
 
 function update(){
@@ -86,6 +96,15 @@ function update(){
         ball.y <= rightPaddle.height
     ){
         ball.vx*=-1;
+    }
+
+    if(isColliding(ball, leftPaddle)){
+        ball.vx *= -1;
+        ball.x = leftPaddle.x + leftPaddle.w + ball.r;
+    }
+    if(isColliding(ball, rightPaddle)){
+        ball.vx *= -1;
+        ball.x = rightPaddle.x - ball.r;
     }
 
     if(ball.x<0){
